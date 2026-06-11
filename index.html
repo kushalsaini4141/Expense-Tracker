@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  
+  <title>Expense Tracker</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="container">
+
+    <h1 class="heading">Expense Tracker</h1>
+    <form class="setbalance ">
+          <label>Initial Balance</label>
+          <input type="number" id="initialbalance">
+          <p id="IntiBalerr" class="validmsg">Please set the initial balance</p>
+          <button id="addBalance" >Add balance</button>
+    </form>
+
+    <div class="wrapper">
+
+
+      <form class="form-card">
+
+        <div class="balance-box">
+          <p>Current Balance</p>
+          <h1 id="currenBalance">₹0</h1>
+        </div>
+
+        
+
+        <div class="form-group">
+          <label>Description</label>
+          <input type="text" id="description">
+          <p id="descriptionerr" class="validmsg">please add the description value</p>
+        </div>
+
+        <div class="form-group">
+          <label>Amount</label>
+          <input type="number" id="amount">
+          <p id="Amoutnerr" class="validmsg">Enter the valid amount</p>
+        </div>
+
+        <div class="form-group">
+          <label>Transaction Type</label>
+
+          <select id="transactionType">
+            <option></option>
+            <option>Income</option>
+            <option>Expense</option>
+          </select>
+          <p id="selecerr" class="validmsg">Please select the One of them</p>
+        </div>
+
+        <button class="btn" id="addButton">
+          Add Transaction
+        </button>
+
+      </form>
+ 
+      <div class="transactions-card">
+
+        <div class="top-bar">
+          <h2>Transaction History</h2>
+
+          <div class="total-transactions">
+            0 Transactions
+          </div>
+        </div>
+
+        <table>
+
+          <thead>
+            <tr>
+              <th>Description</th>
+              <th>Type</th>
+              <th>Amount</th>
+            </tr>
+          </thead>
+
+          <tbody id="tablebody">
+
+          </tbody>
+
+        </table>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</body>
+<script src="script.js"></script>
+</html>
